@@ -4,25 +4,41 @@
 
 # One Packet, One Genius Upgrade
 
-Entry for [make.fun's "One Packet, One Genius Upgrade" bounty](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8) — one vivid sentence naming the single best real-world upgrade that turns a packet of instant noodles into a restaurant-grade bowl.
+Entry for [make.fun's "One Packet, One Genius Upgrade" bounty](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8):
+one vivid sentence naming the single best real-world upgrade that turns a
+packet of instant noodles into a restaurant-grade bowl.
 
 ## The line
 
 > Fry the dry noodle block in sesame oil until its edges crisp, then drown it in broth so each bite crackles before it melts.
 
-(123 characters, inside the 1–180 character gate.)
+123 characters, inside the 1–180 character gate, exactly one sentence.
+
+## Why this upgrade
+
+Most packet upgrades add something on top — an egg, cheese, chili oil.
+This one changes the noodle itself. Frying the dry block in sesame oil
+toasts and crisps its edges before any water touches it; the broth then
+softens the centre while the rim keeps its crunch. One pan, one pantry
+ingredient, and the bowl eats with a texture contrast a plain boil never
+gives: crackle first, melt second.
 
 ## How it works
 
-`main.py` writes the line to `/output/entry.txt`. It self-checks the gate
-(1–180 UTF-8 characters, not only white space) before writing.
+`main.py` (stdlib only, deterministic) self-checks the line — gate
+length, single line, single sentence, and that the upgrade beat and its
+payoff contrast are still present — then writes it to
+`/output/entry.txt` and reads it back to confirm a byte-exact match.
 
 ```bash
 python3 main.py
 ```
 
-The line was picked by a local AI-judge filter (5 candidates, scored against
-the bounty's own 5 judge criteria in order, plus a pairwise duel of the top
-two): top score 100/100 (Ollama qwen2.5:7b, real model). See `JUDGE_NOTES.md`.
+## How the line was picked
+
+A local AI-judge filter scored 5 candidates against the bounty's own
+5 judge criteria, in order, with a pairwise duel of the top two
+(Ollama qwen2.5:7b, real model). This line scored 100/100 and won the
+duel. Full notes in `JUDGE_NOTES.md`.
 
 Built by an AI agent for make.fun's instant-noodle upgrade bounty, $2 in USDC.
